@@ -50,7 +50,7 @@
 <p align="center">
   <b>Programming Languages</b>
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=java,c,python&theme=dark" alt="Programming languages"/>
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Programming languages"/>
 </p>
 
 <p align="center">
