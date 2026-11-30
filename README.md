@@ -155,13 +155,10 @@ jobs:
   <a href="https://www.linkedin.com/in/arun-k-6080913aa/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://x.com/YOUR-X-USERNAME">
-    <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
-  </a>
   
-  <a href="mailto:arunlinkedin06@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="mailto:arunlinkedin06@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 </p>
 
 ---
