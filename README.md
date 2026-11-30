@@ -90,7 +90,11 @@
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Arun-hub006&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Arun-hub006&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
 </p>
 
 ---
@@ -99,24 +103,38 @@
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arun-hub006/Arun-hub006/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Arun-hub006/Arun-hub006/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Arun-hub006/Arun-hub006/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/Arun-hub006/Arun-hub006/output/github-contribution-grid-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
 </p>
 
 <!--
-GITHUB ACTION SETUP:
+==================== GITHUB ACTION SETUP ====================
 
-1. Create a repository named Arun-hub006.
-2. Go to Settings → Actions → General.
-3. Enable read and write permissions for GitHub Actions.
-4. Create the following workflow:
+IMPORTANT:
+Create this separate file in your repository:
 
-File: .github/workflows/snake.yml
+.github/workflows/snake.yml
+
+Paste the following YAML into that file:
 
 name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
@@ -125,8 +143,9 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Generate Snake Animation
+      - name: Generate Snake
         uses: Platane/snk@v3
         with:
           github_user_name: Arun-hub006
@@ -134,7 +153,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push Snake Animation
+      - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
@@ -142,8 +161,20 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-5. Go to Actions and manually run Generate Contribution Snake.
-6. Your output branch will contain the generated animation.
+==================== SETUP INSTRUCTIONS ====================
+
+1. Open your GitHub profile repository.
+2. Go to Settings → Actions → General.
+3. Under Workflow permissions, enable Read and write permissions.
+4. Create the .github/workflows/snake.yml file.
+5. Paste and commit the workflow.
+6. Open the Actions tab.
+7. Select Generate Contribution Snake.
+8. Click Run workflow.
+9. Wait for the workflow to complete successfully.
+10. Check that the output branch has been created.
+
+============================================================
 -->
 
 ---
@@ -155,10 +186,10 @@ jobs:
   <a href="https://www.linkedin.com/in/arun-k-6080913aa/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  
-  <a href="mailto:arunlinkedin06@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+
+  <a href="mailto:arunlinkedin06@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 ---
