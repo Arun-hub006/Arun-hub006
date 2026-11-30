@@ -158,16 +158,8 @@ jobs:
   <a href="https://x.com/YOUR-X-USERNAME">
     <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
   </a>
-  <a href="https://www.instagram.com/YOUR-INSTAGRAM-USERNAME">
-    <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://www.tiktok.com/@YOUR-TIKTOK-USERNAME">
-    <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-  <a href="https://www.youtube.com/@YOUR-YOUTUBE-CHANNEL">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-  <a href="mailto:YOUR-EMAIL@gmail.com">
+  
+  <a href="mailto:arunlinkedin06@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
